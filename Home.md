@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
@@ -165,7 +164,6 @@ $.fn.imagesLoaded = function(a) {
   </div>
   <div class="clear"></div>
   
-  <!-- Begin Menu -->
 <div id="menu" class="menu opacity">
     <ul>
        <li><a href="#">Nosotros</a>
@@ -203,14 +201,13 @@ $.fn.imagesLoaded = function(a) {
     </ul>
     <br style="clear: left" />
   </div>
-  <!-- End Menu --> 
   
-  <!-- Begin Container -->
+  
   <div id="container" class="opacity">
     <h2>Nuestro Personal</h2>
     <p></p>
     
-     <!-- Begin Portfolio -->
+   
       <div id="portfolio">
         <ul id="filtering-nav">
           <li>Filtros:</li>
@@ -236,22 +233,21 @@ $.fn.imagesLoaded = function(a) {
           <div class="box col5 cat3"><a href="rafa.php"><span class="overlay details"></span><img src="style/images/profes/rafa.png" alt="" /></a></div>	         
          <div class="box col5 cat2"><a href="norma.php"><span class="overlay details"></span><img src="style/images/profes/norma.png" alt="" /></a></div>		  
         </div>
-        <!-- .wrap --> 
+        
     </div>
-    <!-- End Portfolio -->
+    
     
     <div class="clear"></div>
     <div id="footer">
    
       <div class="footer-top"></div>
-      <!-- Divider -->
-       
-        <!-- End Form --> 
+      
+        
       </div>
       <div class="clear"></div>
     </div>
   </div>
-  <!-- End Container -->
+ 
   
   <div id="copyright" class="opacity">
     <p>Av. La Palma No. 125, Col. Vista Hermosa </p>        
@@ -260,7 +256,7 @@ $.fn.imagesLoaded = function(a) {
          <p>&copy;2015 Portal de TIC's || Todos los derechos reservados</p>
   </div>
 </div>
-<!-- End Wrapper --> 
+
 
 
 
